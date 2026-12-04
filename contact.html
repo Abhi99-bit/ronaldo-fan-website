@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cristiano Ronaldo Fan Contact</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+
+<header id="site-header">
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="career.html">Career</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="playing-style.html">Playing Style</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+    <h1>Cristiano Ronaldo Fan Sign-Up</h1>
+
+    <p>
+        Try the fan feedback form below. This is a classroom demonstration: your entries are validated in your browser, not sent or stored. Use fictional details.
+    </p>
+
+    <form id="fan-form" action="#" method="post">
+
+        <label for="first-name">First Name:</label>
+        <input type="text" id="first-name" name="first-name" required>
+
+        <br><br>
+
+        <label for="last-name">Last Name:</label>
+        <input type="text" id="last-name" name="last-name">
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" max="120">
+
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+               title="Enter your phone number in this format: 123-456-7890">
+
+        <br><br>
+
+        <label for="favorite-club">Favorite Ronaldo Club:</label>
+        <select id="favorite-club" name="favorite-club" required>
+            <option value="">-- Please choose one --</option>
+            <option value="sporting-cp">Sporting CP</option>
+            <option value="manchester-united">Manchester United</option>
+            <option value="real-madrid">Real Madrid</option>
+            <option value="juventus">Juventus</option>
+            <option value="al-nassr">Al Nassr</option>
+        </select>
+
+        <br><br>
+
+        <fieldset>
+            <legend>What do you like most about Ronaldo?</legend>
+
+            <input type="radio" id="speed" name="favorite-skill" value="speed">
+            <label for="speed">Speed</label>
+
+            <input type="radio" id="finishing" name="favorite-skill" value="finishing">
+            <label for="finishing">Finishing</label>
+
+            <input type="radio" id="dribbling" name="favorite-skill" value="dribbling">
+            <label for="dribbling">Dribbling</label>
+
+            <input type="radio" id="heading" name="favorite-skill" value="heading">
+            <label for="heading">Heading</label>
+        </fieldset>
+
+        <br>
+
+        <label for="favorite-year">Favorite Ronaldo Year:</label>
+        <input type="text" id="favorite-year" name="favorite-year">
+
+        <br><br>
+
+        <label for="feedback">Why do you like Cristiano Ronaldo?</label>
+        <br>
+        <textarea id="feedback" name="feedback" rows="5" cols="40"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+        <p id="fan-result" role="status" aria-live="polite"></p>
+    </form>
+
+    <h2>Ronaldo Image</h2>
+
+    <img src="images/ronaldo-achievements.jpg"
+         alt="Cristiano Ronaldo celebrating a soccer achievement">
+
+    <h2>Ronaldo Video</h2>
+
+    <video controls width="500">
+        <source src="media/ronaldo-video.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+
+    <h2>Ronaldo Audio</h2>
+
+    <audio controls>
+        <source src="media/ronaldo-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+</main>
+
+<footer>
+    <p>Abhishek Jamkatel</p>
+</footer>
+
+
+<script src="contact.js"></script>
+</body>
+
+</html>

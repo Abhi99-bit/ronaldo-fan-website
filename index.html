@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>About Cristiano Ronaldo</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header id="site-header">
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="career.html">Career</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="playing-style.html">Playing Style</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <h1>Cristiano Ronaldo</h1>
+        <img class="hero-decoration" src="images/ronaldo-achievements.jpg" alt="">
+
+        <p>
+            Cristiano Ronaldo is one of the most famous soccer players
+            in the world. This website introduces his career,
+            achievements, and playing style.
+        </p>
+
+        <section class="card-row" aria-label="Explore Cristiano Ronaldo">
+            <article class="card">
+                <h2>Career</h2>
+                <p>Discover the clubs and milestones that shaped Ronaldo's soccer career.</p>
+                <a href="career.html">Explore his career</a>
+            </article>
+            <article class="card">
+                <h2>Achievements</h2>
+                <p>Explore his major awards, trophies, and records.</p>
+                <a href="achievements.html">Explore his achievements</a>
+            </article>
+            <article class="card">
+                <h2>Playing Style</h2>
+                <p>Learn about his speed, shooting, and other key skills.</p>
+                <a href="playing-style.html">Explore his playing style</a>
+            </article>
+        </section>
+
+        <section class="quiz-section" aria-labelledby="quiz-heading">
+            <h2 id="quiz-heading">Cristiano Ronaldo Trivia Quiz</h2>
+            <p>Test your Ronaldo knowledge with three questions. Select an answer for each question and check your score.</p>
+            <form id="ronaldo-quiz" action="#" method="POST">
+                <div id="quiz-questions"></div>
+                <button type="submit">Check My Answers</button>
+                <button type="reset" id="quiz-reset">Try Again</button>
+                <p id="quiz-result" role="status" aria-live="polite"></p>
+                <div id="quiz-feedback" aria-label="Question feedback"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Abhishek Jamkatel</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
